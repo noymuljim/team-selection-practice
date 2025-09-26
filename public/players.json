@@ -1,0 +1,122 @@
+[
+  {
+    "playerImage": "https://i.ibb.co.com/tMc0YgH8/62f8838e5fbb9.jpg",
+    "playerName": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "playingRole": "All-rounder",
+    "rating": 9.5,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox spin",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/gFQrs5Kc/97b5a2ad675562e737fb28a58c84d7eb.jpg",
+    "playerName": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "playingRole": "Batsman",
+    "rating": 9.0,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "None",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/KpfGbcjw/2021-07-23-T064306-Z-1-LYNXMPEH6-M09-C-RTROPTP-3-CRICKET-WORLDCUP-WIN-BGD-1630903251878-166227441707.webp",
+    "playerName": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "playingRole": "Bowler",
+    "rating": 8.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/QvLm96zx/Mahmudullah-WC-ton-1425885630.jpg",
+    "playerName": "Mohammad Naim",
+    "country": "Bangladesh",
+    "playingRole": "Batsman",
+    "rating": 8.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/xtdTcxvY/ob-1740989740.jpg",
+    "playerName": "Nahidul Islam",
+    "country": "Bangladesh",
+    "playingRole": "All-rounder",
+    "rating": 7.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/G4nSGXzy/128432605-gettyimages-1236726881.jpg",
+    "playerName": "Rejaur Rahman Raja",
+    "country": "Bangladesh",
+    "playingRole": "Bowler",
+    "rating": 7.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm orthodox spin",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/TqdCrNDS/6eec7c20-5981-11ef-a905-1d09b5151059.jpg",
+    "playerName": "Irfan Sukkur",
+    "country": "Bangladesh",
+    "playingRole": "All-rounder",
+    "rating": 7.3,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/y201FTV/David-Miller-1.jpg",
+    "playerName": "Akif Javed",
+    "country": "Pakistan",
+    "playingRole": "Bowler",
+    "rating": 7.9,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price":"3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/chzSfgGV/004f7130-80ce-11f0-ad70-1d759b1b01bd.jpg",
+    "playerName": "Haider Ali",
+    "country": "Pakistan",
+    "playingRole": "Batsman",
+    "rating": 8.0,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "None",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/CKWwg0nj/Rahmanullah-Gurbaz-784x441.webp",
+    "playerName": "Curtis Campher",
+    "country": "Ireland",
+    "playingRole": "All-rounder",
+    "rating": 8.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/4gdtm6WZ/000-96-W4-B6-e1621670208778-1-1.jpg",
+    "playerName": "Dawid Malan",
+    "country": "England",
+    "playingRole": "Batsman",
+    "rating": 8.7,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "None",
+    "price": "3500,000 USD"
+  },
+  {
+    "playerImage": "https://i.ibb.co.com/y201FTV/David-Miller-1.jpg",
+    "playerName": "Khaled Ahmed",
+    "country": "Bangladesh",
+    "playingRole": "Bowler",
+    "rating": 7.6,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast medium",
+    "price": "3500,000 USD"
+  }
+]
